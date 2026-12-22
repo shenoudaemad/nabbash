@@ -1,0 +1,7 @@
+$ nabbash carve overwritten.ext4 -o overwritten-carve --min-size 1K
+
+recovered   18 files, 882.33 KiB
+state       17 structurally valid, 1 repaired, 0 truncated, 0 unverified
+by type     mp4 4, zip 4, png 4, jpeg 3, pdf 3
+time        2.78s (737 MiB/s over 2.00 GiB)
+report      overwritten-carve/report.json

@@ -1,0 +1,7 @@
+$ nabbash carve deleted.ext4 -o deleted-carve --min-size 1K
+
+recovered   20 files, 927.88 KiB
+state       20 structurally valid, 0 repaired, 0 truncated, 0 unverified
+by type     jpeg 4, pdf 4, png 4, zip 4, mp4 4
+time        2.85s (719 MiB/s over 2.00 GiB)
+report      deleted-carve/report.json

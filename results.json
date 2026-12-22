@@ -1,0 +1,609 @@
+{
+  "version": "0.1.0",
+  "image_bytes": 2147483648,
+  "block_bytes": 4096,
+  "overwrite_bytes": 20480,
+  "overwrite_files": {
+    "jpg-0.jpg": 0,
+    "pdf-0.pdf": 0,
+    "png-0.png": 1,
+    "zip-0.zip": 1,
+    "mp4-0.mp4": 1
+  },
+  "truth": [
+    {
+      "name": "jpg-0.jpg",
+      "inode": 12,
+      "offset": 34762752,
+      "sha256": "e034cc23ac817139f645bf27bc93537d9c30bdcb1b7fa9716f7981da62b98a1f",
+      "size": 31848
+    },
+    {
+      "name": "jpg-1.jpg",
+      "inode": 13,
+      "offset": 34795520,
+      "sha256": "4f9fb7b365fb43b0fc8d625ff911a60f1856c535d61f753bd16895860a6f9a4d",
+      "size": 30712
+    },
+    {
+      "name": "jpg-2.jpg",
+      "inode": 14,
+      "offset": 34828288,
+      "sha256": "f01ffd61c63ad6d315336c474fcb550a31874cfa91d0d979024fcc30e6d4cf66",
+      "size": 28862
+    },
+    {
+      "name": "jpg-3.jpg",
+      "inode": 15,
+      "offset": 34861056,
+      "sha256": "8abcc8ed33b5cebc958ea5a49b0e830897ed27955c0ff2d34adf7b049245c2ab",
+      "size": 30373
+    },
+    {
+      "name": "mp4-0.mp4",
+      "inode": 16,
+      "offset": 34893824,
+      "sha256": "aa4ad25a7aa68d8312d9d5e59b211c537d752dafb857c9aa6f2a0cec8f9a1cd4",
+      "size": 81981
+    },
+    {
+      "name": "mp4-1.mp4",
+      "inode": 17,
+      "offset": 34979840,
+      "sha256": "fad6da11a3da94bcb7c0d8d1fcb107c70f8a94c93fee85dda9ad734d1e27e700",
+      "size": 121731
+    },
+    {
+      "name": "mp4-2.mp4",
+      "inode": 18,
+      "offset": 35102720,
+      "sha256": "a83dcf4d8f91490aa3fe558266be4ebe958d5171cd0630ed10f1d2c286d6cb1b",
+      "size": 156506
+    },
+    {
+      "name": "mp4-3.mp4",
+      "inode": 19,
+      "offset": 35262464,
+      "sha256": "db3543b64f934f3b9d1691626823c13abb60a31be31cf520bfdc1d3f62693202",
+      "size": 189330
+    },
+    {
+      "name": "pdf-0.pdf",
+      "inode": 20,
+      "offset": 35454976,
+      "sha256": "309551680676c62c240ce3474e855a49daccd0caf5abd62c152aaeaff1c40550",
+      "size": 14792
+    },
+    {
+      "name": "pdf-1.pdf",
+      "inode": 21,
+      "offset": 35471360,
+      "sha256": "fc3a11cb7e16c4e5cc3927bea624d8ae77cacea4cf0808688d5babcf397532b4",
+      "size": 14792
+    },
+    {
+      "name": "pdf-2.pdf",
+      "inode": 22,
+      "offset": 35487744,
+      "sha256": "8f9cf69393aeb839fb61d51a622c8543a1206101ebb555562605daf106c13963",
+      "size": 14792
+    },
+    {
+      "name": "pdf-3.pdf",
+      "inode": 23,
+      "offset": 35504128,
+      "sha256": "b0d880f12bdd4d321526342c8a8c230b42798ca8d2aaa4ab3724194eee41e107",
+      "size": 14792
+    },
+    {
+      "name": "png-0.png",
+      "inode": 24,
+      "offset": 35520512,
+      "sha256": "12d7e0d93f8f380fad570d087e7e1749c1cd50ca65f2b20e7e815c7b62a908c7",
+      "size": 16718
+    },
+    {
+      "name": "png-1.png",
+      "inode": 25,
+      "offset": 35540992,
+      "sha256": "edba5848c45135dea9cfc866b50e8ae390040458f3baf023ff8b601d003ece8c",
+      "size": 16810
+    },
+    {
+      "name": "png-2.png",
+      "inode": 26,
+      "offset": 35561472,
+      "sha256": "8a23ac6772325f897416cb17138c12aa3d827e8524cdb360bf7626bcf76a13ff",
+      "size": 16897
+    },
+    {
+      "name": "png-3.png",
+      "inode": 27,
+      "offset": 35581952,
+      "sha256": "e0de29c74082e36cdbdbacbf77225dc868f349916ef4a7ab91fba9c6bd8cb9f6",
+      "size": 16675
+    },
+    {
+      "name": "zip-0.zip",
+      "inode": 28,
+      "offset": 35602432,
+      "sha256": "1713b369c2b6e20aba40cc9bab4e1d09430554dd9b1119d04905c36e50dc49a0",
+      "size": 38135
+    },
+    {
+      "name": "zip-1.zip",
+      "inode": 29,
+      "offset": 35643392,
+      "sha256": "02ffb080723945413b0711b166562fa5f603d0380f523f21b5ed5144fe4099e7",
+      "size": 38135
+    },
+    {
+      "name": "zip-2.zip",
+      "inode": 30,
+      "offset": 35684352,
+      "sha256": "5746abc88e43e571086f3a352a4ff23549fa8ac38d500feb5cdf3ea14757f141",
+      "size": 38135
+    },
+    {
+      "name": "zip-3.zip",
+      "inode": 31,
+      "offset": 35725312,
+      "sha256": "8ddfdfc19bc2d8065d48ba4690d6a9dc3f9abce628a84aade87e06661f31eacd",
+      "size": 38135
+    }
+  ],
+  "measurements": [
+    {
+      "scenario": "deleted",
+      "mode": "carve",
+      "scan_s": 2.848,
+      "wall_s": 2.8648,
+      "extras": 0,
+      "results": [
+        {
+          "name": "jpg-0.jpg",
+          "outcome": "exact",
+          "output": "carved/00001_000002127000.jpg"
+        },
+        {
+          "name": "jpg-1.jpg",
+          "outcome": "exact",
+          "output": "carved/00002_00000212f000.jpg"
+        },
+        {
+          "name": "jpg-2.jpg",
+          "outcome": "exact",
+          "output": "carved/00003_000002137000.jpg"
+        },
+        {
+          "name": "jpg-3.jpg",
+          "outcome": "exact",
+          "output": "carved/00004_00000213f000.jpg"
+        },
+        {
+          "name": "mp4-0.mp4",
+          "outcome": "exact",
+          "output": "carved/00005_000002147000.mp4"
+        },
+        {
+          "name": "mp4-1.mp4",
+          "outcome": "exact",
+          "output": "carved/00006_00000215c000.mp4"
+        },
+        {
+          "name": "mp4-2.mp4",
+          "outcome": "exact",
+          "output": "carved/00007_00000217a000.mp4"
+        },
+        {
+          "name": "mp4-3.mp4",
+          "outcome": "exact",
+          "output": "carved/00008_0000021a1000.mp4"
+        },
+        {
+          "name": "pdf-0.pdf",
+          "outcome": "exact",
+          "output": "carved/00009_0000021d0000.pdf"
+        },
+        {
+          "name": "pdf-1.pdf",
+          "outcome": "exact",
+          "output": "carved/00010_0000021d4000.pdf"
+        },
+        {
+          "name": "pdf-2.pdf",
+          "outcome": "exact",
+          "output": "carved/00011_0000021d8000.pdf"
+        },
+        {
+          "name": "pdf-3.pdf",
+          "outcome": "exact",
+          "output": "carved/00012_0000021dc000.pdf"
+        },
+        {
+          "name": "png-0.png",
+          "outcome": "exact",
+          "output": "carved/00013_0000021e0000.png"
+        },
+        {
+          "name": "png-1.png",
+          "outcome": "exact",
+          "output": "carved/00014_0000021e5000.png"
+        },
+        {
+          "name": "png-2.png",
+          "outcome": "exact",
+          "output": "carved/00015_0000021ea000.png"
+        },
+        {
+          "name": "png-3.png",
+          "outcome": "exact",
+          "output": "carved/00016_0000021ef000.png"
+        },
+        {
+          "name": "zip-0.zip",
+          "outcome": "exact",
+          "output": "carved/00017_0000021f4000.zip"
+        },
+        {
+          "name": "zip-1.zip",
+          "outcome": "exact",
+          "output": "carved/00018_0000021fe000.zip"
+        },
+        {
+          "name": "zip-2.zip",
+          "outcome": "exact",
+          "output": "carved/00019_000002208000.zip"
+        },
+        {
+          "name": "zip-3.zip",
+          "outcome": "exact",
+          "output": "carved/00020_000002212000.zip"
+        }
+      ],
+      "exact": 20,
+      "damaged": 0,
+      "missing": 0
+    },
+    {
+      "scenario": "deleted",
+      "mode": "undelete",
+      "scan_s": 0.014,
+      "wall_s": 0.0162,
+      "extras": 0,
+      "results": [
+        {
+          "name": "jpg-0.jpg",
+          "outcome": "exact",
+          "output": "undeleted/000012.jpg"
+        },
+        {
+          "name": "jpg-1.jpg",
+          "outcome": "exact",
+          "output": "undeleted/000013.jpg"
+        },
+        {
+          "name": "jpg-2.jpg",
+          "outcome": "exact",
+          "output": "undeleted/000014.jpg"
+        },
+        {
+          "name": "jpg-3.jpg",
+          "outcome": "exact",
+          "output": "undeleted/000015.jpg"
+        },
+        {
+          "name": "mp4-0.mp4",
+          "outcome": "exact",
+          "output": "undeleted/000016.mp4"
+        },
+        {
+          "name": "mp4-1.mp4",
+          "outcome": "exact",
+          "output": "undeleted/000017.mp4"
+        },
+        {
+          "name": "mp4-2.mp4",
+          "outcome": "exact",
+          "output": "undeleted/000018.mp4"
+        },
+        {
+          "name": "mp4-3.mp4",
+          "outcome": "exact",
+          "output": "undeleted/000019.mp4"
+        },
+        {
+          "name": "pdf-0.pdf",
+          "outcome": "exact",
+          "output": "undeleted/000020.pdf"
+        },
+        {
+          "name": "pdf-1.pdf",
+          "outcome": "exact",
+          "output": "undeleted/000021.pdf"
+        },
+        {
+          "name": "pdf-2.pdf",
+          "outcome": "exact",
+          "output": "undeleted/000022.pdf"
+        },
+        {
+          "name": "pdf-3.pdf",
+          "outcome": "exact",
+          "output": "undeleted/000023.pdf"
+        },
+        {
+          "name": "png-0.png",
+          "outcome": "exact",
+          "output": "undeleted/000024.png"
+        },
+        {
+          "name": "png-1.png",
+          "outcome": "exact",
+          "output": "undeleted/000025.png"
+        },
+        {
+          "name": "png-2.png",
+          "outcome": "exact",
+          "output": "undeleted/000026.png"
+        },
+        {
+          "name": "png-3.png",
+          "outcome": "exact",
+          "output": "undeleted/000027.png"
+        },
+        {
+          "name": "zip-0.zip",
+          "outcome": "exact",
+          "output": "undeleted/000028.zip"
+        },
+        {
+          "name": "zip-1.zip",
+          "outcome": "exact",
+          "output": "undeleted/000029.zip"
+        },
+        {
+          "name": "zip-2.zip",
+          "outcome": "exact",
+          "output": "undeleted/000030.zip"
+        },
+        {
+          "name": "zip-3.zip",
+          "outcome": "exact",
+          "output": "undeleted/000031.zip"
+        }
+      ],
+      "exact": 20,
+      "damaged": 0,
+      "missing": 0
+    },
+    {
+      "scenario": "overwritten",
+      "mode": "carve",
+      "scan_s": 2.78,
+      "wall_s": 2.7822,
+      "extras": 0,
+      "results": [
+        {
+          "name": "jpg-0.jpg",
+          "outcome": "missing",
+          "output": null
+        },
+        {
+          "name": "jpg-1.jpg",
+          "outcome": "exact",
+          "output": "carved/00001_00000212f000.jpg"
+        },
+        {
+          "name": "jpg-2.jpg",
+          "outcome": "exact",
+          "output": "carved/00002_000002137000.jpg"
+        },
+        {
+          "name": "jpg-3.jpg",
+          "outcome": "exact",
+          "output": "carved/00003_00000213f000.jpg"
+        },
+        {
+          "name": "mp4-0.mp4",
+          "outcome": "damaged",
+          "output": "carved/00004_000002147000.mp4"
+        },
+        {
+          "name": "mp4-1.mp4",
+          "outcome": "exact",
+          "output": "carved/00005_00000215c000.mp4"
+        },
+        {
+          "name": "mp4-2.mp4",
+          "outcome": "exact",
+          "output": "carved/00006_00000217a000.mp4"
+        },
+        {
+          "name": "mp4-3.mp4",
+          "outcome": "exact",
+          "output": "carved/00007_0000021a1000.mp4"
+        },
+        {
+          "name": "pdf-0.pdf",
+          "outcome": "missing",
+          "output": null
+        },
+        {
+          "name": "pdf-1.pdf",
+          "outcome": "exact",
+          "output": "carved/00008_0000021d4000.pdf"
+        },
+        {
+          "name": "pdf-2.pdf",
+          "outcome": "exact",
+          "output": "carved/00009_0000021d8000.pdf"
+        },
+        {
+          "name": "pdf-3.pdf",
+          "outcome": "exact",
+          "output": "carved/00010_0000021dc000.pdf"
+        },
+        {
+          "name": "png-0.png",
+          "outcome": "damaged",
+          "output": "carved/00011_0000021e0000.png"
+        },
+        {
+          "name": "png-1.png",
+          "outcome": "exact",
+          "output": "carved/00012_0000021e5000.png"
+        },
+        {
+          "name": "png-2.png",
+          "outcome": "exact",
+          "output": "carved/00013_0000021ea000.png"
+        },
+        {
+          "name": "png-3.png",
+          "outcome": "exact",
+          "output": "carved/00014_0000021ef000.png"
+        },
+        {
+          "name": "zip-0.zip",
+          "outcome": "damaged",
+          "output": "carved/00015_0000021f4000.zip"
+        },
+        {
+          "name": "zip-1.zip",
+          "outcome": "exact",
+          "output": "carved/00016_0000021fe000.zip"
+        },
+        {
+          "name": "zip-2.zip",
+          "outcome": "exact",
+          "output": "carved/00017_000002208000.zip"
+        },
+        {
+          "name": "zip-3.zip",
+          "outcome": "exact",
+          "output": "carved/00018_000002212000.zip"
+        }
+      ],
+      "exact": 15,
+      "damaged": 3,
+      "missing": 2
+    },
+    {
+      "scenario": "overwritten",
+      "mode": "undelete",
+      "scan_s": 0.009,
+      "wall_s": 0.0114,
+      "extras": 0,
+      "results": [
+        {
+          "name": "jpg-0.jpg",
+          "outcome": "damaged",
+          "output": "undeleted/000012.bin"
+        },
+        {
+          "name": "jpg-1.jpg",
+          "outcome": "exact",
+          "output": "undeleted/000013.jpg"
+        },
+        {
+          "name": "jpg-2.jpg",
+          "outcome": "exact",
+          "output": "undeleted/000014.jpg"
+        },
+        {
+          "name": "jpg-3.jpg",
+          "outcome": "exact",
+          "output": "undeleted/000015.jpg"
+        },
+        {
+          "name": "mp4-0.mp4",
+          "outcome": "damaged",
+          "output": "undeleted/000016.mp4"
+        },
+        {
+          "name": "mp4-1.mp4",
+          "outcome": "exact",
+          "output": "undeleted/000017.mp4"
+        },
+        {
+          "name": "mp4-2.mp4",
+          "outcome": "exact",
+          "output": "undeleted/000018.mp4"
+        },
+        {
+          "name": "mp4-3.mp4",
+          "outcome": "exact",
+          "output": "undeleted/000019.mp4"
+        },
+        {
+          "name": "pdf-0.pdf",
+          "outcome": "damaged",
+          "output": "undeleted/000020.bin"
+        },
+        {
+          "name": "pdf-1.pdf",
+          "outcome": "exact",
+          "output": "undeleted/000021.pdf"
+        },
+        {
+          "name": "pdf-2.pdf",
+          "outcome": "exact",
+          "output": "undeleted/000022.pdf"
+        },
+        {
+          "name": "pdf-3.pdf",
+          "outcome": "exact",
+          "output": "undeleted/000023.pdf"
+        },
+        {
+          "name": "png-0.png",
+          "outcome": "damaged",
+          "output": "undeleted/000024.png"
+        },
+        {
+          "name": "png-1.png",
+          "outcome": "exact",
+          "output": "undeleted/000025.png"
+        },
+        {
+          "name": "png-2.png",
+          "outcome": "exact",
+          "output": "undeleted/000026.png"
+        },
+        {
+          "name": "png-3.png",
+          "outcome": "exact",
+          "output": "undeleted/000027.png"
+        },
+        {
+          "name": "zip-0.zip",
+          "outcome": "damaged",
+          "output": "undeleted/000028.zip"
+        },
+        {
+          "name": "zip-1.zip",
+          "outcome": "exact",
+          "output": "undeleted/000029.zip"
+        },
+        {
+          "name": "zip-2.zip",
+          "outcome": "exact",
+          "output": "undeleted/000030.zip"
+        },
+        {
+          "name": "zip-3.zip",
+          "outcome": "exact",
+          "output": "undeleted/000031.zip"
+        }
+      ],
+      "exact": 15,
+      "damaged": 5,
+      "missing": 0
+    }
+  ],
+  "split_zip_exact": true,
+  "platform": "Linux x86_64",
+  "vcpu": 1,
+  "e2fsprogs": "mke2fs 1.46.5 (30-Dec-2021)"
+}

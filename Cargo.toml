@@ -1,0 +1,22 @@
+[package]
+name = "nabbash"
+version = "0.1.0"
+edition = "2021"
+authors = ["Shenouda Emad"]
+description = "Open-source deleted-file recovery for disk images: signature carving (JPEG/PNG/PDF/ZIP/MP4) plus ext4 inode recovery. Zero dependencies."
+license = "MIT"
+repository = "https://github.com/shenoudaemad/nabbash"
+readme = "README.md"
+keywords = ["forensics", "carving", "ext4", "undelete", "recovery"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "nabbash"
+path = "nabbash.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

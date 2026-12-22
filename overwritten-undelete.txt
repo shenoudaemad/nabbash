@@ -1,0 +1,7 @@
+$ nabbash undelete overwritten.ext4 -o overwritten-undelete --min-size 1K --no-names
+
+recovered   20 files, 927.88 KiB
+state       0 structurally valid, 0 repaired, 0 truncated, 20 unverified
+by type     zip 4, mp4 4, png 4, jpeg 3, pdf 3, unknown 2
+time        0.009s (inode recovery; not a full image scan)
+report      overwritten-undelete/report.json
